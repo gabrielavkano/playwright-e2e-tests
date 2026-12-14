@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { gerarUsuario, Usuario } from '../../helpers/helper-cadastro';
+import { gerarUsuario, Usuario } from '../helpers/helper-cadastro';
 
 // Preenche nome + e-mail e clica em Signup (usado nos dois testes)
 async function iniciarCadastro(page: Page, usuario: Usuario) {
